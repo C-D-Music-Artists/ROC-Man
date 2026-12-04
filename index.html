@@ -162,6 +162,24 @@
     margin: 0;
 }
 </style>
+<style id="be-a-star-release-style">
+#music .be-a-star-release { display:grid; grid-template-columns:minmax(0,330px) minmax(0,1fr); align-items:center; gap:clamp(24px,6vw,90px); width:100%; max-width:1100px; box-sizing:border-box; margin:60px auto; padding:clamp(20px,3vw,32px); background:#1d1c1a; border:1px solid #35332e; border-radius:16px; }
+#music .be-a-star-release .latest-release-image { width:100%; max-width:330px; height:auto; aspect-ratio:1; margin:0; overflow:hidden; border:1px solid #655439; border-radius:12px; box-sizing:border-box; }
+#music .be-a-star-release .latest-release-image img { display:block; width:100%; height:100%; object-fit:contain; filter:none; opacity:1; transform:none; }
+#music .be-a-star-release .latest-release-content { min-width:0; width:100%; text-align:left; }
+#music .be-a-star-release h3 { text-transform:none; margin:12px 0; }
+#music .be-a-star-release .star-date { color:#d4b578; font-weight:600; letter-spacing:.08em; margin:0 0 16px; }
+#music .star-countdown { display:inline-flex; flex-direction:column; align-items:center; min-width:110px; padding:12px 20px; border:1px solid #655439; border-radius:9px; background:#141414; color:#d4b578; margin-top:12px; box-sizing:border-box; }
+#music .star-countdown[hidden] { display:none; }
+#music .star-countdown-number { font-size:2.5rem; line-height:1.15; font-variant-numeric:tabular-nums; }
+#music .star-countdown-label { font-size:.75rem; letter-spacing:.1em; font-weight:600; }
+@media(max-width:700px) { #music .be-a-star-release { grid-template-columns:minmax(0,1fr); gap:24px; } #music .be-a-star-release .latest-release-image { margin:auto; } #music .be-a-star-release .latest-release-content { text-align:center; } }
+
+#music .star-preorder { color:#d4b578; font-weight:600; margin:18px 0 0; }
+#music .star-metadata { border-top:1px solid #454037; margin-top:18px; padding-top:12px; color:#bdbab5; font-size:.85rem; line-height:1.6; }
+#music .star-metadata p { margin:0; color:inherit; font-size:inherit; }
+#music .star-preorder[hidden] { display:none; }
+</style>
 </head>
 
 
@@ -403,16 +421,22 @@
                 =================================== -->
 
                 <!-- FADE TO BLACK – OUT NOW -->
-<div class="latest-release new-music-progress">
-    <div class="latest-release-image">
-        <img src="images/releases/fade-to-black.png" alt="ROC-Man – New music in progress">
-        <div class="new-music-overlay" aria-hidden="true"><span>?</span></div>
-    </div>
+<div class="latest-release be-a-star-release">
+    <div class="latest-release-image"><img src="images/releases/be-a-star.webp" alt="ROC-Man – be a Star" width="1000" height="1000"></div>
     <div class="latest-release-content">
-        <span class="release-label">NEW MUSIC IN PROGRESS</span>
-        <h3>A NEW ROC-MAN SONG IS COMING</h3>
-        <p class="release-description">I'm currently working on my next release. More details will be revealed soon.</p>
-        <p class="release-status">STAY TUNED</p>
+        <span class="release-label" id="star-release-label">UPCOMING RELEASE</span>
+        <h3>be a Star</h3>
+        <p class="star-date"><time datetime="2027-01-01">JANUARY 1, 2027</time></p>
+        <p class="release-description">A new year. A new song. A new chapter.</p>
+        <div class="star-countdown" id="star-countdown" hidden>
+            <span class="star-countdown-number" id="star-days"></span>
+            <span class="star-countdown-label" id="star-days-label">DAYS TO GO</span>
+        </div>
+        <p class="star-preorder" id="star-preorder">Pre-order starts December 24, 2026</p>
+        <div class="star-metadata">
+            <p>Released by: C.D. Music Artists · LC 104845</p>
+            <p>UPC: 721900511990</p>
+        </div>
     </div>
 </div>
 
@@ -1321,6 +1345,32 @@
     <script src="js/navigation.js"></script>
 
 
+<script id="be-a-star-countdown-script">
+(() => {
+    const release = Date.UTC(2027, 0, 1);
+    const preorder = Date.UTC(2026, 11, 24);
+    const formatter = new Intl.DateTimeFormat('en-CA', {timeZone:'Europe/Berlin', year:'numeric', month:'2-digit', day:'2-digit'});
+    const box = document.getElementById('star-countdown');
+    const number = document.getElementById('star-days');
+    const label = document.getElementById('star-days-label');
+    const status = document.getElementById('star-release-label');
+    const info = document.getElementById('star-preorder');
+    function update() {
+        const parts = Object.fromEntries(formatter.formatToParts(new Date()).map(p => [p.type,p.value]));
+        const today = Date.UTC(Number(parts.year), Number(parts.month)-1, Number(parts.day));
+        const days = (release - today) / 86400000;
+        box.hidden = days <= 0;
+        info.hidden = days <= 0;
+        status.textContent = days <= 0 ? 'RELEASED' : today >= preorder ? 'PRE-ORDER' : 'UPCOMING RELEASE';
+        info.textContent = today >= preorder ? 'Pre-order link coming soon' : 'Pre-order starts December 24, 2026';
+        number.textContent = days > 1 ? String(days) : '';
+        number.hidden = days <= 1;
+        label.textContent = days === 1 ? 'TOMORROW' : 'DAYS TO GO';
+    }
+    update();
+    setInterval(update, 1000);
+})();
+</script>
 </body>
 
 </html>
