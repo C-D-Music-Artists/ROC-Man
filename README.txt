@@ -1,14 +1,4 @@
-ROC-Man – Biografie-Webseiten (DE / EN)
+Update in bestehendes Repository kopieren, Ordnerstruktur beibehalten. Backup erstellen. Keine bestehenden Assets löschen. sitemap-releases.xml zusätzlich in Search Console einreichen oder URLs in bestehende Sitemap übernehmen. Songlängen, BPM, Tonarten, individuelle Keyboard-Credits und fehlende IDs ergänzen. Apple Music On My Way ist Radio Edit wie in der Vorlage. Externe Links und nicht bereitgestellte Assets nicht live geprüft.
+RC2: Spielzeiten, 4/4, Genre, bekannte ISRC, 83 BPM bei be a Star, Tempowechsel bei Under Two Moons. On My Way: zwei Versionen mit eigenen Links und ISRC. Radio-Release-Datum noch abgleichen. Fehlende BPM, Tonarten und individuelle Instrumente nicht öffentlich angezeigt. Fade to Black: Dauer aus MP3-Eigenschaften, Originalmaster noch abgleichen.
 
-Dieses ZIP ist als Ergänzung zum BESTEHENDEN GitHub-Repository gedacht.
-Ordnerstruktur ins Repository-Hauptverzeichnis übernehmen:
-- index.html (englische Startseite, angepasst)
-- de/index.html (deutsche Startseite, angepasst)
-- biography.html (englische Biografie)
-- de/biography.html (deutsche Biografie)
-- images/biography/*.png (Bilder aus dem bestehenden EPK)
-- downloads/*.pdf (die freigegebenen EPK-Versionen)
-
-WICHTIG: Bestehende css/, js/, images/, fonts/, lyrics/, stories/ und sonstige Dateien NICHT löschen! Nur diese Dateien/Ordner ergänzen bzw. die beiden index.html ersetzen.
-Die Biografieseiten haben eigene CSS-Regeln und verwenden keine externen Bibliotheken.
-Bitte nach Upload die beiden Biografie-Links und PDF-Downloads testen.
+RC3: Neue typografische Kopfzeile auf allen 16 Songdetailseiten. Startseiten unveraendert.
