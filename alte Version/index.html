@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- ==========================================
+         TITLE & DESCRIPTION
+    =========================================== -->
+<title>ROC-Man | Official Website – Independent Rock Artist</title>
+<meta content="Official website of ROC-Man, independent rock artist from Germany. Discover music, releases, videos and the story behind ROC-Man." name="description"/>
+<!-- ==========================================
+         CANONICAL
+    =========================================== -->
+<link href="https://c-d-music-artists.github.io/ROC-Man/" rel="canonical"/>
+<!-- ==========================================
+         LANGUAGE VERSIONS
+    =========================================== -->
+<link href="https://c-d-music-artists.github.io/ROC-Man/" hreflang="en" rel="alternate"/>
+<link href="https://c-d-music-artists.github.io/ROC-Man/de/" hreflang="de" rel="alternate"/>
+<link href="https://c-d-music-artists.github.io/ROC-Man/" hreflang="x-default" rel="alternate"/>
+<!-- ==========================================
+         OPEN GRAPH / SOCIAL SHARING
+    =========================================== -->
+<meta content="website" property="og:type"/>
+<meta content="ROC-Man | Official Website" property="og:title"/>
+<meta content="Independent rock artist from Germany. Discover music, releases, videos and the world of ROC-Man." property="og:description"/>
+<meta content="https://c-d-music-artists.github.io/ROC-Man/" property="og:url"/>
+<meta content="https://c-d-music-artists.github.io/ROC-Man/images/hero/hero-background.png" property="og:image"/>
+<meta content="ROC-Man – Independent Rock Artist" property="og:image:alt"/>
+<meta content="ROC-Man" property="og:site_name"/>
+<!-- ==========================================
+         TWITTER / X CARD
+    =========================================== -->
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="ROC-Man | Official Website" name="twitter:title"/>
+<meta content="Independent rock artist from Germany. Discover music, releases and videos by ROC-Man." name="twitter:description"/>
+<meta content="https://c-d-music-artists.github.io/ROC-Man/images/hero/hero-background.png" name="twitter:image"/>
+<!-- ==========================================
+         FAVICONS & APPLE TOUCH ICON
+    =========================================== -->
+<link href="images/icons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="images/icons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="images/icons/favicon.ico" rel="shortcut icon"/>
+<link href="images/icons/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<meta content="ROC-Man" name="apple-mobile-web-app-title"/>
+<!-- ==========================================
+         FONT AWESOME – LOCAL
+    =========================================== -->
+<link href="fonts/fontawesome/css/all.min.css" rel="stylesheet"/>
+<!-- ==========================================
+         CSS
+    =========================================== -->
+<link href="css/style.css" rel="stylesheet"/>
+<link href="css/navigation.css" rel="stylesheet"/>
+<link href="css/hero.css" rel="stylesheet"/>
+<link href="css/sections.css" rel="stylesheet"/>
+<link href="css/footer.css" rel="stylesheet"/>
+<link href="css/responsive.css" rel="stylesheet"/>
+<style id="release-button-alignment">
+.release-info .release-links {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    margin-top: 18px;
+}
+.release-info .release-links > a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: none;
+    align-self: stretch;
+    min-height: 42px;
+    box-sizing: border-box;
+    margin: 0;
+}
+</style>
+<style id="be-a-star-release-style">
+#music .be-a-star-release { display:grid; grid-template-columns:minmax(0,330px) minmax(0,1fr); align-items:center; gap:clamp(24px,6vw,90px); width:100%; max-width:1100px; box-sizing:border-box; margin:60px auto; padding:clamp(20px,3vw,32px); background:#1d1c1a; border:1px solid #35332e; border-radius:16px; }
+#music .be-a-star-release .latest-release-image { width:100%; max-width:330px; height:auto; aspect-ratio:1; margin:0; overflow:hidden; border:1px solid #655439; border-radius:12px; box-sizing:border-box; }
+#music .be-a-star-release .latest-release-image img { display:block; width:100%; height:100%; object-fit:contain; filter:none; opacity:1; transform:none; }
+#music .be-a-star-release .latest-release-content { min-width:0; width:100%; text-align:left; }
+#music .be-a-star-release h3 { text-transform:none; margin:12px 0; }
+#music .be-a-star-release .star-date { color:#d4b578; font-weight:600; letter-spacing:.08em; margin:0 0 16px; }
+#music .star-countdown { display:inline-flex; flex-direction:column; align-items:center; min-width:110px; padding:12px 20px; border:1px solid #655439; border-radius:9px; background:#141414; color:#d4b578; margin-top:12px; box-sizing:border-box; }
+#music .star-countdown[hidden] { display:none; }
+#music .star-countdown-number { font-size:2.5rem; line-height:1.15; font-variant-numeric:tabular-nums; }
+#music .star-countdown-label { font-size:.75rem; letter-spacing:.1em; font-weight:600; }
+@media(max-width:700px) { #music .be-a-star-release { grid-template-columns:minmax(0,1fr); gap:24px; } #music .be-a-star-release .latest-release-image { margin:auto; } #music .be-a-star-release .latest-release-content { text-align:center; } }
+
+#music .star-preorder { color:#d4b578; font-weight:600; margin:18px 0 0; }
+#music .star-metadata { border-top:1px solid #454037; margin-top:18px; padding-top:12px; color:#bdbab5; font-size:.85rem; line-height:1.6; }
+#music .star-metadata p { margin:0; color:inherit; font-size:inherit; }
+#music .star-preorder[hidden] { display:none; }
+</style>
+</head>
+<body>
+<!-- ==========================================
+         NAVIGATION
+    =========================================== -->
+<header class="site-header">
+<nav class="navigation">
+<button aria-expanded="false" aria-label="Open navigation" class="menu-toggle" type="button">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<ul class="nav-links">
+<li>
+<a href="#home">Home</a>
+</li>
+<li>
+<a href="#about">About</a>
+</li>
+<li>
+<a href="#music">Music</a>
+</li>
+<li>
+<a href="#videos">Videos</a>
+</li>
+<li>
+<a href="#connect">Connect</a>
+</li>
+<li><a href="biography.html">Biography</a></li>
+<li class="language-switch">
+<a href="de/index.html" hreflang="de" lang="de">
+            DE
+        </a>
+</li>
+</ul>
+</nav>
+</header>
+<!-- ==========================================
+         MAIN
+    =========================================== -->
+<main>
+<!-- ======================================
+             HERO
+        ======================================= -->
+<section class="hero" id="home">
+<div class="hero-content">
+<!-- ROC-MAN LOGO -->
+<h1 class="hero-logo">
+<img alt="ROC-Man" src="images/logo/roc-man-logo.png"/>
+</h1>
+<p class="hero-subtitle">
+                    Independent Rock Artist
+                </p>
+<p class="hero-tagline">
+                    Music. Stories. Emotion.
+                </p>
+</div>
+</section>
+<!-- ======================================
+             ABOUT
+        ======================================= -->
+<section class="section" id="about">
+<div class="section-container about-layout">
+<!-- ARTIST IMAGE -->
+<div class="about-image">
+<img alt="ROC-Man – Independent Rock Artist" src="images/artist/roc-man.png"/>
+</div>
+<!-- ABOUT CONTENT -->
+<div class="about-content">
+<h2>
+                        About ROC-Man
+                    </h2>
+<p>
+                        ROC-Man is an independent rock artist,
+                        songwriter and multi-instrumentalist from Germany.
+                    </p>
+<p>
+                        His music combines powerful rock elements with
+                        emotional melodies, cinematic atmosphere and a
+                        strong sense of storytelling.
+                    </p>
+<p>
+                        After decades of experience with bass, guitar,
+                        keyboards and vocals, ROC-Man writes, arranges
+                        and produces his own music with a focus on
+                        individuality, emotion and musical variety.
+                    </p>
+<p class="bio-home-cta"><a href="biography.html" style="display:inline-block;padding:13px 20px;border:1px solid #22d3d7;border-radius:8px;color:#22d3d7;text-decoration:none;font-weight:700;margin:12px 0 18px">Discover the full story &amp; download the EPK →</a></p>
+<!-- ARTIST FACTS -->
+<div class="artist-facts">
+<div class="artist-fact">
+<span class="fact-title">
+                                Musical Philosophy
+                            </span>
+<span class="fact-text">
+                                Music without boundaries. Driven by emotion.
+                            </span>
+</div>
+<div class="artist-fact">
+<span class="fact-title">
+                                Artist
+                            </span>
+<span class="fact-text">
+                                Songwriter · Multi-Instrumentalist
+                            </span>
+</div>
+<div class="artist-fact">
+<span class="fact-title">
+                                Based in
+                            </span>
+<span class="fact-text">
+                                Germany
+                            </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================================
+             MUSIC
+        ======================================= -->
+<section class="section" id="music">
+<div class="section-container">
+<h2>
+                    Music
+                </h2>
+<p>
+                    Discover the releases of ROC-Man – from the debut
+                    single to the latest release.
+                </p>
+<!-- ==================================
+                     LATEST RELEASE
+                =================================== -->
+<!-- FADE TO BLACK – OUT NOW -->
+<div class="latest-release be-a-star-release">
+<div class="latest-release-image"><img alt="ROC-Man – be a Star" height="1000" src="images/releases/be-a-star.webp" width="1000"/></div>
+<div class="latest-release-content">
+<span class="release-label" id="star-release-label">UPCOMING RELEASE</span>
+<h3>be a Star</h3><a class="catalogue-link" href="releases/be-a-star.html">Discover this song →</a>
+<p class="star-date"><time datetime="2027-01-01">JANUARY 1, 2027</time></p>
+<p class="release-description">A new year. A new song. A new chapter.</p>
+<div class="star-countdown" hidden="" id="star-countdown">
+<span class="star-countdown-number" id="star-days"></span>
+<span class="star-countdown-label" id="star-days-label">DAYS TO GO</span>
+</div>
+<p class="star-preorder" id="star-preorder">Pre-order starts December 24, 2026</p>
+<div class="star-metadata">
+<p>Released by: C.D. Music Artists · LC 104845</p>
+<p>UPC: 721900511990</p>
+</div>
+</div>
+</div>
+<!-- ==================================
+                     DISCOGRAPHY
+                =================================== -->
+<div class="discography">
+<h3 class="discography-title">
+                        Discography
+                    </h3>
+<div class="release-grid">
+<!-- FADE TO BLACK – OUT NOW -->
+<article class="release-card fade-to-black-card">
+<div class="release-cover">
+<img alt="Fade to Black by ROC-Man" loading="lazy" src="images/releases/fade-to-black.png"/>
+</div>
+<div class="release-info">
+<h3>Fade to Black</h3><a class="catalogue-link" href="releases/fade-to-black.html">Discover this song →</a>
+<p class="release-date">15 October 2026</p>
+<p class="release-note">New single · Out Now</p>
+<div class="release-links">
+<a class="spotify-button" href="https://open.spotify.com/intl-de/track/0zMo52sTWxFb1TjRSL2Ozy?si=7044504298064d65" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-brands fa-spotify"></i> Listen on Spotify</a>
+<a class="spotify-button apple-music-button" href="https://music.apple.com/us/song/fade-to-black/6820849874" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-brands fa-apple"></i> Listen on Apple Music</a>
+<a class="lyrics-button" href="lyrics/fade-to-black.html"><i aria-hidden="true" class="fa-solid fa-music"></i> Lyrics</a>
+</div>
+</div>
+</article>
+<!-- BE RICH CLASSIC -->
+<article class="release-card">
+<div class="release-cover">
+<img alt="Be Rich Classic by ROC-Man" src="images/releases/be-rich-classic.png"/>
+</div>
+<div class="release-info">
+<h3>
+                                    Be Rich (Classic)
+                                </h3><a class="catalogue-link" href="releases/be-rich-classic.html">Discover this song →</a>
+<p class="release-date">
+                                    27 August 2026
+                                </p>
+<div class="release-links">
+<a class="spotify-button" href="https://open.spotify.com/intl-de/album/1zSmi5itFywDlst1k0nYLS?si=yEwp0l70Rb24Q1l5yk1F3A" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-spotify"></i>
+
+                                Listen on Spotify
+
+                            </a>
+<a class="spotify-button apple-music-button" href="https://music.apple.com/us/album/be-rich-classic-single/6800726509" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-brands fa-apple"></i> Listen on Apple Music</a>
+<a class="lyrics-button" href="lyrics/be-rich-classic.html">
+<i class="fa-solid fa-music"></i>
+
+                             Lyrics
+
+                            </a>
+</div>
+<a class="story-button" href="stories/be-rich-classic.html">
+<span class="story-button-icon">◆</span>
+<span class="story-button-text">
+                            Discover this Story
+                             </span>
+<span class="story-button-arrow">›</span>
+</a>
+</div>
+</article>
+<!-- ON MY WAY -->
+<article class="release-card">
+<div class="release-cover">
+<img alt="On My Way by ROC-Man" src="images/releases/on-my-way.png"/>
+</div>
+<div class="release-info">
+<h3>
+                                    On My Way
+                                </h3><a class="catalogue-link" href="releases/on-my-way.html">Discover this song →</a>
+<p class="release-date">
+                                    30 July 2026
+                                </p>
+<div class="release-links">
+<a class="spotify-button" href="https://open.spotify.com/album/63BgoiWxuk1EM7VSU4ixPR" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-spotify"></i>
+
+                                    Listen on Spotify
+
+                                </a>
+<a class="spotify-button apple-music-button" href="https://music.apple.com/us/album/on-my-way-radio-edit-single/6791947142" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-brands fa-apple"></i> Apple Music · Radio Edit</a>
+<a class="lyrics-button" href="lyrics/on-my-way.html">
+<i class="fa-solid fa-music"></i>
+
+                                     Lyrics
+
+                                </a>
+</div>
+</div>
+</article>
+<!-- THE PROPHECY -->
+<article class="release-card">
+<div class="release-cover">
+<img alt="The Prophecy by ROC-Man" src="images/releases/the-prophecy.png"/>
+</div>
+<div class="release-info">
+<h3>
+                                    The Prophecy
+                                </h3><a class="catalogue-link" href="releases/the-prophecy.html">Discover this song →</a>
+<p class="release-date">
+                                    2 July 2026
+                                </p>
+<div class="release-links">
+<a class="spotify-button" href="https://open.spotify.com/track/3TfQsyWj0d17XHrDQp5COg" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-spotify"></i>
+
+                                    Listen on Spotify
+
+                                </a>
+<a class="spotify-button apple-music-button" href="https://music.apple.com/us/song/the-prophecy/6784110756" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-brands fa-apple"></i> Listen on Apple Music</a>
+<a class="lyrics-button" href="lyrics/the-prophecy.html">
+<i class="fa-solid fa-music"></i>
+
+                                     Lyrics
+
+                                </a>
+</div>
+</div>
+</article>
+<!-- UNDER TWO MOONS -->
+<article class="release-card">
+<div class="release-cover">
+<img alt="Under Two Moons by ROC-Man" src="images/releases/under-two-moons.png"/>
+</div>
+<div class="release-info">
+<h3>
+                                    Under Two Moons
+                                </h3><a class="catalogue-link" href="releases/under-two-moons.html">Discover this song →</a>
+<p class="release-date">
+                                    1 June 2026
+                                </p>
+<div class="release-links">
+<a class="spotify-button" href="https://open.spotify.com/album/4n6eaKFpwlajCrJNxXuaZn" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-spotify"></i>
+
+                                    Listen on Spotify
+
+                                </a>
+<a class="spotify-button apple-music-button" href="https://music.apple.com/us/song/under-two-moons/6773418969" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-brands fa-apple"></i> Listen on Apple Music</a>
+<a class="lyrics-button" href="lyrics/under-two-moons.html">
+<i class="fa-solid fa-music"></i>
+
+                                        Lyrics
+
+                                </a>
+</div>
+<a class="story-button" href="stories/mission-k2-18b.html">
+<span class="story-button-icon">✦</span>
+<span class="story-button-text">
+        Discover this Story
+    </span>
+<span class="story-button-arrow">→</span>
+</a>
+<a class="story-button story-button-secondary" href="stories/vaelira-cyravon.html">
+<span class="story-button-icon">✦</span>
+<span class="story-button-text">
+        Meet Vaelira &amp; Cyravon
+    </span>
+<span class="story-button-arrow">→</span>
+</a>
+</div></article>
+<!-- COLOURFUL LIFE -->
+<article class="release-card">
+<div class="release-cover">
+<img alt="Colourful Life by ROC-Man" src="images/releases/colourful-life.png"/>
+</div>
+<div class="release-info">
+<h3>
+                                    Colourful Life
+                                </h3><a class="catalogue-link" href="releases/colourful-life.html">Discover this song →</a>
+<p class="release-date">
+                                    1 May 2026
+                                </p>
+<div class="release-links">
+<a class="spotify-button" href="https://open.spotify.com/album/0oySOfG784m7y689wS3gAf" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-spotify"></i>
+
+                                    Listen on Spotify
+
+                                </a>
+<a class="spotify-button apple-music-button" href="https://music.apple.com/us/song/colourful-life/6763430450" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-brands fa-apple"></i> Listen on Apple Music</a>
+<a class="lyrics-button" href="lyrics/colourful-life.html">
+<i class="fa-solid fa-music"></i>
+
+    Lyrics
+
+</a>
+</div>
+</div>
+</article>
+<!-- BE RICH -->
+<article class="release-card debut-release">
+<div class="release-cover">
+<img alt="Be Rich by ROC-Man" src="images/releases/be-rich.png"/>
+<span class="debut-badge">
+                                    Debut Release
+                                </span>
+</div>
+<div class="release-info">
+<h3>
+                                    Be Rich
+                                </h3><a class="catalogue-link" href="releases/be-rich.html">Discover this song →</a>
+<p class="release-date">
+                                    16 April 2026
+                                </p>
+<p class="release-note">
+                                    The first official release by ROC-Man.
+                                </p>
+<div class="release-links">
+<a class="spotify-button" href="https://open.spotify.com/album/4Uc6cNQEiB47ICOP4BoA3X" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-spotify"></i>
+
+                                    Listen on Spotify
+
+                                </a>
+<a class="spotify-button apple-music-button" href="https://music.apple.com/us/song/be-rich/1893597605" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-brands fa-apple"></i> Listen on Apple Music</a>
+<a class="lyrics-button" href="lyrics/be-rich.html">
+<i class="fa-solid fa-music"></i>
+
+    Lyrics
+
+</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================================
+             VIDEOS
+        ======================================= -->
+<section class="section" id="videos">
+<div class="section-container">
+<h2>
+                    Videos
+                </h2>
+<p class="video-section-intro">
+                    Watch selected music videos by ROC-Man.
+                </p>
+<div class="video-grid">
+<!-- BE RICH (CLASSIC) -->
+<article class="video-card">
+<a class="video-thumbnail" href="https://youtube.com/shorts/arBI447_RO4?feature=share" rel="noopener noreferrer" target="_blank">
+<img alt="Be Rich (Classic) – ROC-Man music video" src="images/releases/be-rich-classic.png"/>
+<span class="youtube-overlay">
+<i class="fa-brands fa-youtube"></i>
+<span>
+                YouTube
+            </span>
+</span>
+<span class="official-video-badge">
+<i class="fa-solid fa-play"></i>
+
+            Official Music Video
+
+        </span>
+</a>
+<div class="video-info">
+<h3>
+            Be Rich (Classic)
+        </h3>
+<p>
+            Official Music Video
+        </p>
+<a class="youtube-button" href="https://youtube.com/shorts/arBI447_RO4?feature=share" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-youtube"></i>
+
+            Watch on YouTube
+
+        </a>
+</div>
+</article>
+<!-- ON MY WAY -->
+<article class="video-card">
+<a class="video-thumbnail" href="https://youtu.be/ZpmEY4rkCJg" rel="noopener noreferrer" target="_blank">
+<img alt="On My Way – ROC-Man music video" src="images/releases/on-my-way.png"/>
+<span class="youtube-overlay">
+<i class="fa-brands fa-youtube"></i>
+<span>
+                                    YouTube
+                                </span>
+</span>
+<span class="official-video-badge">
+<i class="fa-solid fa-play"></i>
+
+                                Official Music Video
+
+                            </span>
+</a>
+<div class="video-info">
+<h3>
+                                On My Way
+                            </h3>
+<p>
+                                Official Music Video
+                            </p>
+<a class="youtube-button" href="https://youtu.be/ZpmEY4rkCJg" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-youtube"></i>
+
+                                Watch on YouTube
+
+                            </a>
+</div>
+</article>
+<!-- THE PROPHECY -->
+<article class="video-card">
+<a class="video-thumbnail" href="https://youtu.be/AXxPPkD5e_4" rel="noopener noreferrer" target="_blank">
+<img alt="The Prophecy – ROC-Man music video" src="images/releases/the-prophecy.png"/>
+<span class="youtube-overlay">
+<i class="fa-brands fa-youtube"></i>
+<span>
+                                    YouTube
+                                </span>
+</span>
+<span class="official-video-badge">
+<i class="fa-solid fa-play"></i>
+
+                                Official Music Video
+
+                            </span>
+</a>
+<div class="video-info">
+<h3>
+                                The Prophecy
+                            </h3>
+<p>
+                                Official Music Video
+                            </p>
+<a class="youtube-button" href="https://youtu.be/AXxPPkD5e_4" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-youtube"></i>
+
+                                Watch on YouTube
+
+                            </a>
+</div>
+</article>
+<!-- UNDER TWO MOONS -->
+<article class="video-card">
+<a class="video-thumbnail" href="https://youtu.be/AIX2CazdppU" rel="noopener noreferrer" target="_blank">
+<img alt="Under Two Moons – ROC-Man music video" src="images/releases/under-two-moons.png"/>
+<span class="youtube-overlay">
+<i class="fa-brands fa-youtube"></i>
+<span>
+                                    YouTube
+                                </span>
+</span>
+<span class="official-video-badge">
+<i class="fa-solid fa-play"></i>
+
+                                Official Music Video
+
+                            </span>
+</a>
+<div class="video-info">
+<h3>
+                                Under Two Moons
+                            </h3>
+<p>
+                                Official Music Video
+                            </p>
+<a class="youtube-button" href="https://youtu.be/AIX2CazdppU" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-youtube"></i>
+
+                                Watch on YouTube
+
+                            </a>
+</div>
+</article>
+</div>
+<!-- ==================================
+                     ROC-MAN ON YOUTUBE
+                =================================== -->
+<div class="youtube-playlists">
+<div class="youtube-playlists-header">
+<span class="youtube-playlists-label">YOUTUBE PLAYLISTS</span>
+<h3>Explore ROC-Man on YouTube</h3>
+<p>Choose from music videos, video shorts and music.</p>
+</div>
+<div class="playlist-grid">
+<a class="playlist-card" href="https://www.youtube.com/playlist?list=PLZtzSuQETqrg" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-youtube playlist-icon"></i>
+<h4>Music Videos</h4>
+<p>Official music videos by ROC-Man</p>
+<span class="playlist-link">View Playlist →</span>
+</a>
+<a class="playlist-card" href="https://www.youtube.com/playlist?list=PLZR_GV0TMxZ0" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-youtube playlist-icon"></i>
+<h4>Video Shorts</h4>
+<p>Short videos and visual stories</p>
+<span class="playlist-link">View Playlist →</span>
+</a>
+<a class="playlist-card" href="https://www.youtube.com/playlist?list=PLzcnLxn7TTpLT32SqvJgU_URwl0F3Nm3p" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-youtube playlist-icon"></i>
+<h4>Music</h4>
+<p>Songs and releases by ROC-Man</p>
+<span class="playlist-link">View Playlist →</span>
+</a>
+</div>
+<div class="youtube-channel-link">
+<a class="youtube-channel-button" href="https://www.youtube.com/@Roc-Man.Official" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-youtube"></i>
+                            Visit ROC-Man on YouTube
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================================
+             CONNECT
+        ======================================= -->
+<section class="section" id="connect">
+<div class="section-container">
+<h3 class="connect-title">
+    Connect with ROC-Man
+</h3>
+<p class="connect-intro">
+                    Listen to music, discover videos and follow ROC-Man.
+                </p>
+<div class="social-links">
+<!-- SPOTIFY -->
+<a class="social-link" href="https://open.spotify.com/artist/63PRbHXSJJXK4QpNXQm5Bz" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-spotify"></i>
+<span>Spotify</span>
+</a>
+<!-- DEEZER -->
+<a class="social-link" href="https://link.deezer.com/s/34sFGLsmfgHbb9fTT3AE9" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-deezer"></i>
+<span>Deezer</span>
+</a>
+<!-- APPLE MUSIC -->
+<a class="social-link" href="https://music.apple.com/us/artist/roc-man/1892825800" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-apple"></i>
+<span>Apple Music</span>
+</a>
+<!-- YOUTUBE -->
+<a class="social-link" href="https://www.youtube.com/@Roc-Man.Official" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-youtube"></i>
+<span>YouTube</span>
+</a>
+<!-- FACEBOOK -->
+<a class="social-link" href="https://www.facebook.com/Official.ROCMan/" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-facebook-f"></i>
+<span>Facebook</span>
+</a>
+<!-- EMAIL -->
+<a class="social-link" href="mailto:roc-man.official@web.de">
+<i class="fa-solid fa-envelope"></i>
+<span>Email</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- ==========================================
+         FOOTER
+    =========================================== -->
+<footer class="site-footer">
+<div class="footer-container">
+<div class="footer-main">
+<p class="footer-copyright">
+                    © 2026 ROC-Man. All rights reserved.
+                </p>
+<p class="footer-label">
+
+                    An artist of
+
+                    <a href="https://c-d-music-artists.github.io/cdmusicartists/" rel="noopener noreferrer" target="_blank">
+
+                        C.D. Music Artists
+
+                    </a>
+</p>
+</div>
+<!-- LEGAL LINKS -->
+<nav aria-label="Legal" class="footer-legal">
+<a href="legal-notice.html">
+                    Legal Notice
+                </a>
+<span aria-hidden="true">
+                    •
+                </span>
+<a href="privacy-policy.html">
+                    Privacy Policy
+                </a>
+</nav>
+</div>
+</footer>
+<!-- ==========================================
+         JAVASCRIPT
+    =========================================== -->
+<script src="js/navigation.js"></script>
+<script id="be-a-star-countdown-script">
+(() => {
+    const release = Date.UTC(2027, 0, 1);
+    const preorder = Date.UTC(2026, 11, 24);
+    const formatter = new Intl.DateTimeFormat('en-CA', {timeZone:'Europe/Berlin', year:'numeric', month:'2-digit', day:'2-digit'});
+    const box = document.getElementById('star-countdown');
+    const number = document.getElementById('star-days');
+    const label = document.getElementById('star-days-label');
+    const status = document.getElementById('star-release-label');
+    const info = document.getElementById('star-preorder');
+    function update() {
+        const parts = Object.fromEntries(formatter.formatToParts(new Date()).map(p => [p.type,p.value]));
+        const today = Date.UTC(Number(parts.year), Number(parts.month)-1, Number(parts.day));
+        const days = (release - today) / 86400000;
+        box.hidden = days <= 0;
+        info.hidden = days <= 0;
+        status.textContent = days <= 0 ? 'RELEASED' : today >= preorder ? 'PRE-ORDER' : 'UPCOMING RELEASE';
+        info.textContent = today >= preorder ? 'Pre-order link coming soon' : 'Pre-order starts December 24, 2026';
+        number.textContent = days > 1 ? String(days) : '';
+        number.hidden = days <= 1;
+        label.textContent = days === 1 ? 'TOMORROW' : 'DAYS TO GO';
+    }
+    update();
+    setInterval(update, 1000);
+})();
+</script>
+</body>
+</html>

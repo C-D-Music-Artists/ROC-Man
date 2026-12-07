@@ -96,6 +96,11 @@
 #music .star-metadata { border-top:1px solid #454037; margin-top:18px; padding-top:12px; color:#bdbab5; font-size:.85rem; line-height:1.6; }
 #music .star-metadata p { margin:0; color:inherit; font-size:inherit; }
 #music .star-preorder[hidden] { display:none; }
+#music .star-musical-specs { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-top:14px; text-align:left; }
+#music .star-musical-specs > div { background:#141414; border:1px solid #454037; border-radius:8px; padding:10px 12px; min-width:0; }
+#music .star-musical-specs span { display:block; font-size:.75rem; color:#bdbab5; }
+#music .star-musical-specs strong { display:block; font-size:1.15rem; color:#d4b578; line-height:1.4; }
+
 </style>
 </head>
 <body>
@@ -256,6 +261,12 @@
 <div class="star-metadata">
 <p>Label: C.D. Music Artists · LC 104845</p>
 <p>UPC: 721900511990</p>
+<div class="star-musical-specs" aria-label="Musikalische Daten">
+<div><span>Tempo</span><strong>83 BPM</strong></div>
+<div><span>Tonart</span><strong>E-Dur</strong></div>
+<div><span>Songlänge</span><strong>03:04</strong></div>
+<div><span>Taktart</span><strong>4/4</strong></div>
+</div>
 </div>
 </div>
 </div>
