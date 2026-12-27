@@ -1,4 +1,4 @@
-/* ROC Analytics 0.6.1 - all optional measurement starts only after permission. */
+/* ROC Analytics 0.6.2 - all optional measurement starts only after permission. */
 (() => {
  'use strict';
  const script=document.currentScript;
@@ -75,6 +75,9 @@
  const host=document.createElement('div');host.className='roc-privacy-host';mount.append(host);
  // Isolated styles protect the dialog from the site's global button/text rules.
  const root=host.attachShadow?host.attachShadow({mode:'open'}):host;
+ // Visual choices do not change the consent fingerprint or its expiry.
+ const position=ds.privacyPosition==='corner'?'corner':'center';
+ const launcherMode=ds.privacyLauncher==='floating'?'floating':'footer';
  const theme=ds.privacyTheme==='light'?'light':'dark';
  const accent=/^#[0-9a-f]{6}$/i.test(ds.privacyAccent||'')?ds.privacyAccent:'#59dcca';
  const style=document.createElement('style');style.textContent=`
@@ -96,14 +99,18 @@
  .roc-privacy-ui a{color:var(--fg);text-decoration:underline;text-underline-offset:2px}
  .roc-privacy-ui .footer{font:12px/1.5 system-ui;color:var(--muted);margin:0}
  .roc-privacy-ui .launcher{position:fixed;z-index:2147483645;bottom:12px;right:12px;font-size:12px;min-height:38px;box-shadow:0 2px 12px #0003}
- @media(max-width:420px){.roc-privacy-ui .panel{padding:16px;inset:auto 8px 8px auto;width:calc(100vw - 16px);max-height:calc(100vh - 16px)}.roc-privacy-ui .actions{gap:7px}.roc-privacy-ui button{padding:9px 5px}}
+ .roc-privacy-ui.center .panel{inset:50% auto auto 50%;transform:translate(-50%,-50%);max-height:calc(100dvh - 32px);box-shadow:0 12px 70px #0009}
+ .roc-privacy-ui.footer-link{text-align:center}.roc-privacy-ui.footer-link .panel{text-align:left}
+ .roc-privacy-ui.footer-link .launcher{position:static;display:inline-block;min-height:44px;background:transparent;border:0;box-shadow:none;padding:10px 12px;color:var(--fg);text-decoration:underline;text-underline-offset:3px;font-size:13px}
+ .roc-privacy-ui.footer-link .launcher:hover{text-decoration-thickness:2px}
+ @media(max-width:420px){.roc-privacy-ui .panel{padding:16px;inset:auto 8px 8px auto;width:calc(100vw - 16px);max-height:calc(100vh - 16px)}.roc-privacy-ui.center .panel{inset:50% auto auto 50%;max-height:calc(100dvh - 16px)}.roc-privacy-ui .actions{gap:7px}.roc-privacy-ui button{padding:9px 5px}}
  `;
  const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt)e.textContent=txt;return e};
  const translations={
   de:{title:'Datenschutz',region:'Datenschutzeinstellungen',intro:'Wir möchten verstehen, wie unsere Webseite genutzt wird, um Inhalte und technische Qualität zu verbessern.',necessary:'Notwendige Funktionen',active:'Immer aktiv',operation:'Technischer Betrieb der Webseite',optional:'Optionale Besucherstatistik',voluntary:'Freiwillig',extended:'Seitenaufrufe, Browser-Sitzungen, Ladezeit und allgemeine Fehler',geo:' sowie das ungefähre Zugriffsland',basicExtra:'; zusätzliche Basis-Aufrufzählung',basic:'Tages-Aufrufe ohne Besucherkennung',yes:'Statistik erlauben',no:'Nur notwendige',settings:'Datenschutz-Einstellungen',stored:'Entscheidung 180 Tage gespeichert. Jederzeit änderbar. ',policy:'Datenschutzhinweise',missing:'Datenschutzhinweise für diese Sprache fehlen. Statistik kann nicht aktiviert werden.',allowed:'Statistik freigegeben.',denied:'Nur notwendige Funktionen gewählt.',ask:'Bitte entscheide, ob du die Statistik erlaubst.'},
   en:{title:'Privacy',region:'Privacy settings',intro:'We would like to understand how our website is used so we can improve its content and technical quality.',necessary:'Necessary functions',active:'Always active',operation:'Technical operation of the website',optional:'Optional visitor analytics',voluntary:'Optional',extended:'Page views, browser sessions, loading time and general errors',geo:' as well as the approximate country of access',basicExtra:'; additional basic page-view counting',basic:'Daily page views without a visitor identifier',yes:'Allow analytics',no:'Necessary only',settings:'Privacy settings',stored:'Your choice is saved for 180 days. You can change it at any time. ',policy:'Privacy notice',missing:'The privacy notice for this language is missing. Analytics cannot be enabled.',allowed:'Analytics enabled.',denied:'Necessary functions only.',ask:'Please choose whether to allow analytics.'}
  };
- const ui=el('div','roc-privacy-ui '+theme),panel=el('section','panel'),title=el('h2','');
+ const ui=el('div','roc-privacy-ui '+theme+' '+position+(launcherMode==='footer'?' footer-link':'')),panel=el('section','panel'),title=el('h2','');
  panel.setAttribute('role','region');
  const intro=el('p','');
  function row(){const x=el('div','row'),tag=el('span','tag'),label=el('strong',''),description=el('span','sub');x.append(tag,label,description);return {x,tag,label,description}}
@@ -137,7 +144,7 @@
   if(choice==='allow'&&!privacyURL)return;
   record={choice,version,time:Date.now()};
   try{localStorage.setItem(consentKey,JSON.stringify(record))}catch{}
-  apply();if(panel.hidden)launcher.focus();
+  apply();if(panel.hidden)launcher.focus({preventScroll:true});
  }
  yes.addEventListener('click',()=>choose('allow'));no.addEventListener('click',()=>choose('necessary'));
  launcher.addEventListener('click',()=>show(true,true));
